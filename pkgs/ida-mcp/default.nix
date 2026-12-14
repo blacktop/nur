@@ -7,27 +7,27 @@ let
   inherit (stdenvNoCC.hostPlatform) system;
   supported = {
     x86_64-linux = {
-      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.0/ida-mcp_9.5.0_Linux_x86_64.tar.gz";
-      hash = "sha256-YVTWLbIIx8wUjF9s+3sOovZn5cvpDLcKcufA/k/M8DU=";
+      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.3/ida-mcp_9.5.3_Linux_x86_64.tar.gz";
+      hash = "sha256-f5sypndi1+n16PUF/a/nSufRVoT4HZ+PXyZhDBNWfu8=";
     };
     aarch64-linux = {
-      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.0/ida-mcp_9.5.0_Linux_arm64.tar.gz";
-      hash = "sha256-Msbr92bLWG+9kI/KEcanX9D1IFIi78Mb0JvvPTMM/RM=";
+      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.3/ida-mcp_9.5.3_Linux_arm64.tar.gz";
+      hash = "sha256-v35RQLBFeFmkQbDjsg7hlsQPptK9mZnlsui+MNYmm28=";
     };
     x86_64-darwin = {
-      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.0/ida-mcp_9.5.0_Darwin_x86_64.tar.gz";
-      hash = "sha256-jnpxPrmz4Nx8ThFmTc9H6CxRe5y7lgK/SGPCdrspGXI=";
+      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.3/ida-mcp_9.5.3_Darwin_x86_64.tar.gz";
+      hash = "sha256-Il/BIsQv/dsRGhNuU0h6zihaAC73ufiozlXKjkSDEAY=";
     };
     aarch64-darwin = {
-      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.0/ida-mcp_9.5.0_Darwin_arm64.tar.gz";
-      hash = "sha256-TfogSLgmV1lTRFYSdp0v5Ul2cpwt+2XaClVufzz4KJQ=";
+      url = "https://github.com/blacktop/ida-mcp-rs/releases/download/v9.5.3/ida-mcp_9.5.3_Darwin_arm64.tar.gz";
+      hash = "sha256-tBWujTP2ajTYXUYCWTSNE1dVUYdQjW1jpIQOK4KD6mc=";
     };
   };
   platform = supported.${system} or (throw "ida-mcp: unsupported system ${system}");
 in
 stdenvNoCC.mkDerivation {
   pname = "ida-mcp";
-  version = "9.5.0";
+  version = "9.5.3";
   src = fetchurl {
     url = platform.url;
     sha256 = platform.hash;
