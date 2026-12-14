@@ -9,10 +9,10 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "0jl4k51c064ib9pfk1p629hvvbd52kqsal2mvpd2awl30yl53ai7";
-    aarch64-linux = "06gjhhal6y3xfpg7m5yzikp39ssvxwvm7s46308ywvjz4hkvq1fi";
-    x86_64-darwin = "1l07jicp838jy4d63jfxdzdilwlhrzcdmip7hcskg08acf0jzy27";
-    aarch64-darwin = "0h64ifpx21701qm5hakv6wk47njf9nk653yhcfgr4s663vh39gp7";
+    x86_64-linux = "110gimg5glnq2c2a7ppm6rs02ffp7jnjkh43lis1pips56z5y0dq";
+    aarch64-linux = "0ld3zlvp5fbhwcjz0xvwvf16dr1q4msqjnv0y1v9rnlk0c51yj8z";
+    x86_64-darwin = "1h6psg0q4l918yhsfgh50v2miaw51v204b7ldpf21drygyw23fhl";
+    aarch64-darwin = "05jkm88r3admkd6476yflkqfvpa2n9zj2i0jq0xvrgq00fvnvyh6";
   };
 
   urlMap = {
