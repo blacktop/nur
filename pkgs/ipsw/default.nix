@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "11dzimha0c6qjywljnpdfvshr8cmmng7hdmylrnr38zgl5bnwzdy";
-    aarch64-linux = "0nwk41pzn1ll6nmsrwszbw90hb59gjhhdsrpxfvzdlww91gblhay";
-    x86_64-darwin = "1x1arqj9h61vhdl9khbmjfmgcyjkaiwnk6qnx2hxr20nb4akjzxg";
-    aarch64-darwin = "05pqanyib3whxlfyvi353l8al14kllk6cxh2fi4gkcyvqm572asw";
+    x86_64-linux = "0jl4k51c064ib9pfk1p629hvvbd52kqsal2mvpd2awl30yl53ai7";
+    aarch64-linux = "06gjhhal6y3xfpg7m5yzikp39ssvxwvm7s46308ywvjz4hkvq1fi";
+    x86_64-darwin = "1l07jicp838jy4d63jfxdzdilwlhrzcdmip7hcskg08acf0jzy27";
+    aarch64-darwin = "0h64ifpx21701qm5hakv6wk47njf9nk653yhcfgr4s663vh39gp7";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/blacktop/ipsw/releases/download/v3.1.761/ipsw_3.1.761_linux_x86_64.tar.gz";
-    aarch64-linux = "https://github.com/blacktop/ipsw/releases/download/v3.1.761/ipsw_3.1.761_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/blacktop/ipsw/releases/download/v3.1.761/ipsw_3.1.761_macOS_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/blacktop/ipsw/releases/download/v3.1.761/ipsw_3.1.761_macOS_arm64.tar.gz";
+    x86_64-linux = "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_linux_x86_64.tar.gz";
+    aarch64-linux = "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/blacktop/ipsw/releases/download/v3.1.762/ipsw_3.1.762_macOS_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "ipsw";
-  version = "3.1.761";
+  version = "3.1.762";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
